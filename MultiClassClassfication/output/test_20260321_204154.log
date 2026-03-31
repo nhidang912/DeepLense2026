@@ -1,0 +1,32 @@
+2026-03-21 20:41:54,734 [INFO] Device: cpu
+2026-03-21 20:41:54,869 [INFO] Input shape of one sample: torch.Size([1, 150, 150])
+2026-03-21 20:41:54,869 [INFO] class_to_idx: {'no': 0, 'sphere': 1, 'vort': 2}
+2026-03-21 20:41:55,270 [INFO] Loaded model from: best_resnet_like_3class_npy.pth
+2026-03-21 20:42:09,723 [INFO] 
+===== Test Results =====
+2026-03-21 20:42:09,723 [INFO] Test Loss     : 0.1997
+2026-03-21 20:42:09,723 [INFO] Test Accuracy : 0.9349
+2026-03-21 20:42:09,723 [INFO] 
+Confusion Matrix:
+[[2448   37   15]
+ [ 156 2257   87]
+ [  57  136 2307]]
+2026-03-21 20:42:09,723 [INFO] 
+Classification Report:
+              precision    recall  f1-score   support
+
+          no     0.9200    0.9792    0.9487      2500
+      sphere     0.9288    0.9028    0.9156      2500
+        vort     0.9577    0.9228    0.9399      2500
+
+    accuracy                         0.9349      7500
+   macro avg     0.9355    0.9349    0.9347      7500
+weighted avg     0.9355    0.9349    0.9347      7500
+
+2026-03-21 20:42:09,724 [INFO] AUC per class:
+2026-03-21 20:42:09,724 [INFO]       no: 0.9919
+2026-03-21 20:42:09,724 [INFO]   sphere: 0.9816
+2026-03-21 20:42:09,724 [INFO]     vort: 0.9917
+2026-03-21 20:42:09,724 [INFO] Macro AUC    : 0.9884
+2026-03-21 20:42:09,724 [INFO] Weighted AUC : 0.9884
+2026-03-21 20:42:10,404 [INFO] ROC curve saved as 'roc_20260321_204210.png'

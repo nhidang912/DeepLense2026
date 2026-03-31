@@ -1,0 +1,33 @@
+2026-04-01 01:07:22,643 [INFO] Device: cuda
+2026-04-01 01:07:23,316 [INFO] Input shape of one sample: torch.Size([1, 150, 150])
+2026-04-01 01:07:23,317 [INFO] Classes: {'no': 0, 'sphere': 1, 'vort': 2}
+2026-04-01 01:07:24,381 [INFO] Loaded model from: model_checkpoint.pth
+2026-04-01 01:07:24,382 [INFO] Total number of parameters: 13658915
+2026-04-01 01:18:03,807 [INFO] 
+===== Test Results =====
+2026-04-01 01:18:03,812 [INFO] Test Loss     : 1.0978
+2026-04-01 01:18:03,812 [INFO] Test Accuracy : 0.3560
+2026-04-01 01:18:03,814 [INFO] 
+Confusion Matrix:
+[[ 855  650  995]
+ [ 741  710 1049]
+ [ 719  676 1105]]
+2026-04-01 01:18:03,815 [INFO] 
+Classification Report:
+              precision    recall  f1-score   support
+
+          no     0.3693    0.3420    0.3551      2500
+      sphere     0.3487    0.2840    0.3131      2500
+        vort     0.3509    0.4420    0.3912      2500
+
+    accuracy                         0.3560      7500
+   macro avg     0.3563    0.3560    0.3531      7500
+weighted avg     0.3563    0.3560    0.3531      7500
+
+2026-04-01 01:18:03,815 [INFO] AUC per class:
+2026-04-01 01:18:03,815 [INFO]       no: 0.5335
+2026-04-01 01:18:03,816 [INFO]   sphere: 0.5148
+2026-04-01 01:18:03,816 [INFO]     vort: 0.5215
+2026-04-01 01:18:03,816 [INFO] Macro AUC    : 0.5233
+2026-04-01 01:18:03,817 [INFO] Weighted AUC : 0.5233
+2026-04-01 01:18:05,490 [INFO] ROC curve saved as 'roc_20260401_011805.png'
